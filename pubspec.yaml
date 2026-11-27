@@ -1,0 +1,21 @@
+name: nus_app
+description: Nordic UART Service (NUS) terminal with scan filter, command buttons and auto-reconnect.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 鎖定版本，避免新版 API 變動 (connect() 參數等)
+  flutter_blue_plus: 1.34.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
